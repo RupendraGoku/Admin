@@ -1,0 +1,32 @@
+export let USERS = [
+  {
+    id: "u1",
+    tenantId: "tenant_1",
+    name: "Ramesh",
+    email: "ramesh@test.com",
+    role: "SellerAdmin",
+    state: "Maharashtra",
+    city: "Pune",
+    active: true,
+  },
+  {
+    id: "u2",
+    tenantId: "tenant_1",
+    name: "Suresh",
+    email: "suresh@test.com",
+    role: "WholesalerAdmin",
+    state: "Gujarat",
+    city: "Ahmedabad",
+    active: false,
+  },
+  {
+    id: "u3",
+    tenantId: "tenant_2",
+    name: "John",
+    email: "john@test.com",
+    role: "SellerAdmin",
+    state: "Texas",
+    city: "Austin",
+    active: true,
+  },
+];

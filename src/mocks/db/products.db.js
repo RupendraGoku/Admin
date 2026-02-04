@@ -1,0 +1,32 @@
+export let PRODUCTS = [
+  {
+    id: "p1",
+    tenantId: "tenant_1",
+    name: "Steel Rod",
+    sku: "RAW-001",
+    type: "RAW",
+    category: "Metals",
+    basePrice: 100,
+    active: true,
+  },
+  {
+    id: "p2",
+    tenantId: "tenant_1",
+    name: "Steel Table",
+    sku: "FIN-001",
+    type: "FINISHED",
+    category: "Furniture",
+    basePrice: 1500,
+    active: true,
+  },
+  {
+    id: "p3",
+    tenantId: "tenant_2",
+    name: "Wood Panel",
+    sku: "RAW-002",
+    type: "RAW",
+    category: "Wood",
+    basePrice: 200,
+    active: true,
+  },
+];
